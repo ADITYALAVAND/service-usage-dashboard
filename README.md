@@ -25,7 +25,13 @@ npm run dev
 
 After dependencies are installed, `npm run dev` starts the frontend and API together at http://127.0.0.1:5173. Open that address in a browser. Stop both with Ctrl+C. If PowerShell blocks npm scripts, use `npm.cmd` in place of `npm`.
 
-Run `npm test` for the two automated tests and `npm run build` to check the frontend build. The build produces static frontend files in `dist/` and needs an API host at the same origin to run outside the development server.
+Run `npm test` for the two automated tests and `npm run build` to check the frontend build. Run `npm start` after building to serve the dashboard and API together at http://localhost:3000.
+
+## Deploy on Render
+
+Create a Free Node web service from this repository's `main` branch. Use `npm ci --include=dev && npm run build` as the build command and `npm start` as the start command. Set the HTTP health check path to `/api/usage`.
+
+The production server serves the React build and API on the same origin. It reads the snapshot from the committed `data/service-usage.json` and uses the port assigned by Render.
 
 ## Folder structure and API flow
 

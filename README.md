@@ -1,5 +1,7 @@
 # ServicePulse
 
+[Open the live ServicePulse demo](https://service-usage-dashboard-wv9h.onrender.com/). The free Render instance may take a moment to wake after inactivity.
+
 ServicePulse is an operations intelligence dashboard for exploring a historical snapshot of service usage. It shows how much traffic each service handled, how often requests failed, and how much recorded spend is available.
 
 ## Features
